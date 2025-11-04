@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Recursos Aprendizaje</string>
+    <string name="btn_agregar">Agregar</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="et_titulo_hint">Título</string>
+    <string name="et_descripcion_hint">Descripción</string>
+    <string name="et_tipo_hint">Tipo (libro, video...)</string>
+    <string name="et_enlace_hint">Enlace</string>
+    <string name="et_imagen_hint">URL imagen (opcional)</string>
+    <string name="titulo_principal">Recursos de Aprendizaje</string>
+    <string name="agregar_recurso">Agregar recurso</string>
+</resources>

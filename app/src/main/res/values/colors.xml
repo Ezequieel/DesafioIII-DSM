@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta principal -->
+    <color name="palette_primary">#6200EE</color>
+    <color name="palette_primary_variant">#3700B3</color>
+    <color name="palette_secondary">#03DAC5</color>
+
+    <!-- Colores de texto y fondo -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Colores usados en item_recurso.xml -->
+    <color name="teal_700">#018786</color>
+    <color name="red">#F44336</color>
+
+    <!-- Colores extra opcionales -->
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_dark">#424242</color>
+</resources>
